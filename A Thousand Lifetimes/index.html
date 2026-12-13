@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>A Thousand Lifetimes: A Knight's Tale</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/phaser@3.90.0/dist/phaser.min.js"></script>
+</head>
+<body>
+
+    <div id="main-menu">
+        <div class="menu-content">
+            <p class="eyebrow">A TALE OF TWO SOULS</p>
+            <h1>A Thousand Lifetimes</h1>
+            <h2>A Knight's Tale</h2>
+            <p>Every great love begins with an adventure.</p>
+
+            <button id="new-game">New Game</button>
+            <button id="continue-game">Continue</button>
+        </div>
+    </div>
+
+    <div id="game-screen" hidden>
+        <header>
+            <div>
+                <small>A THOUSAND LIFETIMES</small>
+                <h2>Chapter I — The Royal Academy</h2>
+            </div>
+            <button id="reset-position">Unstuck</button>
+        </header>
+
+        <div id="game-container"></div>
+
+        <div id="hud">
+            <span id="health">♥ ♥ ♥ ♥ ♥</span>
+            <span id="memories">Memories: 0/3</span>
+            <span id="quest">Speak to Rolando</span>
+        </div>
+
+        <div id="dialogue" hidden>
+            <h3 id="speaker"></h3>
+            <p id="dialogue-text"></p>
+            <button id="next-dialogue">Continue</button>
+        </div>
+
+        <div id="mobile-controls">
+            <button data-key="up">▲</button>
+            <div>
+                <button data-key="left">◀</button>
+                <button data-key="down">▼</button>
+                <button data-key="right">▶</button>
+            </div>
+            <button id="interact">Interact</button>
+        </div>
+
+        <p class="controls">
+            WASD / Arrow Keys — Move | E — Interact
+        </p>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
+

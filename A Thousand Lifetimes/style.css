@@ -1,0 +1,158 @@
+
+* {
+    box-sizing: border-box;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+body {
+    margin: 0;
+    background: #101522;
+    color: #f5ead5;
+    font-family: Georgia, serif;
+}
+
+#main-menu {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background:
+        radial-gradient(ellipse at bottom,
+        #465c53, #1b2438 50%, #101522);
+}
+
+.menu-content {
+    padding: 40px;
+}
+
+.eyebrow {
+    color: #d4b477;
+    letter-spacing: 5px;
+    font-size: 12px;
+}
+
+h1 {
+    font-size: clamp(55px, 10vw, 100px);
+    color: #e6c88c;
+    margin: 15px 0;
+    font-weight: normal;
+    text-shadow: 0 4px 20px #000;
+}
+
+h2 {
+    font-weight: normal;
+}
+
+button {
+    font-family: inherit;
+    background: #252e40;
+    color: #f5ead5;
+    border: 1px solid #bda06b;
+    border-radius: 5px;
+    padding: 12px 24px;
+    cursor: pointer;
+    touch-action: none;
+}
+
+button:hover {
+    background: #bda06b;
+    color: #101522;
+}
+
+.menu-content button {
+    display: block;
+    width: 240px;
+    margin: 15px auto;
+}
+
+#game-screen {
+    max-width: 1280px;
+    margin: auto;
+    padding: 15px;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header small {
+    color: #d4b477;
+    letter-spacing: 4px;
+}
+
+#game-container {
+    border: 2px solid #bda06b;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+canvas {
+    display: block;
+    max-width: 100%;
+    image-rendering: pixelated;
+}
+
+#hud {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 15px;
+    background: #202838;
+}
+
+#health {
+    color: #ed849c;
+}
+
+#dialogue {
+    position: fixed;
+    bottom: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(90%, 750px);
+    padding: 24px;
+    background: #171e2d;
+    border: 2px solid #c6a66b;
+    border-radius: 10px;
+    z-index: 10;
+    box-shadow: 0 10px 50px #0008;
+}
+
+#speaker {
+    color: #e6c88c;
+    margin-top: 0;
+}
+
+#dialogue-text {
+    line-height: 1.7;
+}
+
+.controls {
+    text-align: center;
+    color: #9b9eaa;
+    font-size: 13px;
+}
+
+#mobile-controls {
+    display: none;
+    text-align: center;
+    padding: 15px;
+}
+
+#mobile-controls button {
+    margin: 3px;
+    padding: 12px 20px;
+}
+
+@media (pointer: coarse), (max-width: 768px) {
+    #mobile-controls {
+        display: block;
+    }
+}
